@@ -68,7 +68,7 @@
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/DayMark.git
+   git clone https://github.com/saranshdutta/DayMark.git
    cd DayMark
    ```
 
@@ -97,6 +97,8 @@
 If seed data is loaded, you can log in with:
 - **Email**: `alex@student.edu`
 - **Password**: `password123`
+
+A second demo user is listed in [`docs/demo-account.md`](docs/demo-account.md).
 
 ---
 
